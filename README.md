@@ -18,8 +18,9 @@ I bridge the gap between **High-Performance Logic** and **Creative Expression**.
 | Domain | Technologies |
 | :--- | :--- |
 | **Game Engine** | Unity (C#), Unreal Engine (C++) |
-| **Network & Backend** | **Photon Quantum**, Mirror, xLua  |
-| **Graphics & Art** | **HLSL (ShaderLab)**, Shader Graph, Blender, Photoshop |
+| **Unity Ecosystem**| **UniTask**, **Addressables**, **LitMotion**, DOTween |
+| **Network & Backend** | **Photon Quantum**, Mirror, xLua, Newtonsoft.Json |
+| **Graphics & Art** | **Spine**, **HLSL (ShaderLab)**, Shader Graph, Blender, Photoshop |
 | **Tools & DevOps** | Git, Jenkins, AWS, AI Integration (Voice/Image) |
 
 ---
