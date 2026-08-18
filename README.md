@@ -17,11 +17,12 @@ I bridge the gap between **High-Performance Logic** and **Creative Expression**.
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Game Engine** | Unity (C#), Unreal Engine (C++) |
-| **Unity Ecosystem**| **UniTask**, **Addressables**, **LitMotion**, DOTween |
-| **Network & Backend** | **Photon Quantum**, Mirror, xLua, Newtonsoft.Json |
-| **Graphics & Art** | **Spine**, **HLSL (ShaderLab)**, Shader Graph, Blender, Photoshop |
-| **Tools & DevOps** | Git, Jenkins, AWS, AI Integration (Voice/Image) |
+| **Language** | C, **C#**, C++, **GDScript**, **HLSL (ShaderLab)**, JavaScript, CSS, HTML |
+| **Game Engine** | **Unity**, **Godot**, Unreal Engine |
+| **Unity Ecosystem**| **UniTask**, **LitMotion**, **R3**, **MemoryPack**, **VContainer**, **Addressables**,  DOTween |
+| **Network & Backend** | **Photon Quantum**, **Luban**, **xLua**, Mirror, Newtonsoft.Json |
+| **Graphics & Art** | **Spine**, Shader Graph, Blender, Photoshop |
+| **Tools & DevOps** | Git, Jenkins, AI Integration (Voice/Image) |
 
 ---
 
